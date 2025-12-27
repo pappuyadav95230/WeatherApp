@@ -1,0 +1,68 @@
+.SearchBox {
+  text-align: center;
+  margin: 20px auto;
+  max-width: 500px;
+  padding: 25px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  width: 90%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.SearchBox:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 40px rgba(31, 38, 135, 0.3);
+}
+
+.SearchBox form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .SearchBox {
+    max-width: 600px;
+    padding: 30px;
+  }
+
+  .SearchBox form {
+    flex-direction: row;
+    align-items: flex-end;
+  }
+
+  #city {
+    flex: 1;
+  }
+}
+
+/* Mobile responsiveness */
+@media (max-width: 767px) {
+  .SearchBox {
+    margin: 15px auto;
+    padding: 20px;
+    width: 95%;
+  }
+
+  .SearchBox form {
+    gap: 15px;
+  }
+}
+
+/* Extra small devices */
+@media (max-width: 480px) {
+  .SearchBox {
+    margin: 12px auto;
+    padding: 18px;
+    width: 98%;
+    border-radius: 16px;
+  }
+
+  .SearchBox form {
+    gap: 12px;
+  }
+}
